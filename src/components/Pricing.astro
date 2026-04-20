@@ -1,0 +1,45 @@
+---
+const pricing = [
+  { name: "Corte Next-Gen", price: "$40", detail: "45 min · Fade & Geometría" },
+  { name: "Afeitado Icy Mint", price: "$30", detail: "30 min · Vapor & Toallas Frías/Calientes" },
+  { name: "Full Ritual", price: "$65", detail: "75 min · Cabello & Barba Perfecto" },
+  { name: "Barba Lasser", price: "$25", detail: "20 min · Perfilado ultra preciso" },
+  { name: "Color & Bleach", price: "$90", detail: "120 min · Platinados y fantasía" },
+  { name: "Black Mask Detox", price: "$20", detail: "20 min · Limpieza facial profunda" },
+];
+---
+<section id="precios" class="py-32 relative bg-brand-light">
+  <!-- Dynamic grid background for Light Mode -->
+  <div class="absolute inset-0 opacity-[0.05] z-0" style="background-image: linear-gradient(#00bcd4 1px, transparent 1px), linear-gradient(90deg, #00bcd4 1px, transparent 1px); background-size: 50px 50px;"></div>
+  
+  <div class="container mx-auto px-6 max-w-4xl relative z-10">
+    <div class="text-center mb-20 reveal">
+      <span class="text-neon-cyan uppercase tracking-[0.2em] text-sm font-bold flex justify-center items-center gap-4 mb-4">
+        Transparencia Total
+      </span>
+      <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-extrabold text-brand-dark mt-4">Nuestras <span class="bg-clip-text text-transparent bg-gradient-to-r from-brand-dark to-gray-400">Tarifas</span></h2>
+    </div>
+
+    <div class="relative reveal bg-white rounded-3xl p-8 md:p-14 border border-brand-dark/5 shadow-[0_20px_50px_rgba(45,52,54,0.05)]">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-10">
+        {pricing.map((item, i) => (
+          <div class="group reveal" style={`transition-delay: ${i * 50}ms`}>
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="text-xl font-sans font-bold text-brand-dark group-hover:text-neon-blue transition-colors">{item.name}</h4>
+              <div class="flex-grow border-b-2 border-brand-dark/10 border-dotted mx-4 group-hover:border-neon-pink/50 transition-colors"></div>
+              <span class="text-brand-dark font-black text-2xl tracking-wide group-hover:text-neon-pink transition-colors">{item.price}</span>
+            </div>
+            <p class="text-sm text-brand-dark/60 font-medium tracking-wide">{item.detail}</p>
+          </div>
+        ))}
+      </div>
+      
+      <div class="mt-16 text-center reveal">
+        <a href="#contacto" class="btn-neon inline-block text-white font-bold uppercase tracking-widest text-xs py-4 px-10 rounded-full transition-all duration-300 shadow-xl shadow-neon-blue/20 hover:shadow-neon-pink/30">
+          Reservar Experiencia
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

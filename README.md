@@ -1,43 +1,86 @@
-# Astro Starter Kit: Minimal
+# 👑 The Barber Crown (TBC.)
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+> **Tu ritual de estilo, redefinido.** Barbería de vanguardia y estilo *next-gen*.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+![The Barber Crown Banner](https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=2070)
 
-## 🚀 Project Structure
+**The Barber Crown** es una landing page moderna, de alto impacto y optimizada para el rendimiento, diseñada específicamente para barberías que buscan una presencia digital sofisticada y juvenil.
 
-Inside of your Astro project, you'll see the following folders and files:
+---
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## ✨ Características Principales
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+- 🚀 **Performance Extremo**: Construido con **Astro 6** para una carga ultrarrápida (Zero-JS por defecto).
+- 🎨 **Diseño Premium**: Estética "Light Mode" sofisticada con acentos neón y tipografía elegante (*Montserrat* & *Playfair Display*).
+- 📱 **Totalmente Responsivo**: Experiencia fluida en dispositivos móviles, tablets y escritorio.
+- 🎭 **Animaciones Modernas**: Implementación de *Intersection Observer* para efectos de revelado al hacer scroll.
+- 🛠️ **Arquitectura de Componentes**: Estructura modular y limpia utilizando componentes Astro.
+- 🖼️ **Optimización de Imágenes**: Gestión avanzada de assets con el motor **Sharp**.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+---
 
-Any static assets, like images, can be placed in the `public/` directory.
+## 🛠️ Tecnologías Utilizadas
 
-## 🧞 Commands
+- **Framework**: [Astro](https://astro.build/)
+- **Estilos**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Procesamiento de Imágenes**: [Sharp](https://sharp.pixelplumbing.com/)
+- **Fuentes**: [Google Fonts](https://fonts.google.com/)
 
-All commands are run from the root of the project, from a terminal:
+---
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## 🚀 Instalación y Desarrollo
 
-## 👀 Want to learn more?
+Sigue estos pasos para ejecutar el proyecto localmente:
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/tu-usuario/barberia.git
+   cd barberia
+   ```
+
+2. **Instalar dependencias:**
+   ```bash
+   pnpm install
+   ```
+
+3. **Iniciar el servidor de desarrollo:**
+   ```bash
+   pnpm dev
+   ```
+
+4. **Construir para producción:**
+   ```bash
+   pnpm build
+   ```
+
+---
+
+## 🧞 Comandos Disponibles
+
+| Comando | Acción |
+| :--- | :--- |
+| `pnpm dev` | Inicia el servidor de desarrollo en `localhost:4321` |
+| `pnpm build` | Genera el sitio estático optimizado en `./dist/` |
+| `pnpm preview` | Previsualiza la construcción local de producción |
+| `pnpm astro ...` | Ejecuta comandos de la CLI de Astro |
+
+---
+
+## 🤝 Créditos
+
+Este proyecto fue desarrollado con pasión por el detalle:
+
+- 💻 **Diseño y Desarrollo**: [DEVMARSAN](https://daviddevmx.com/)
+- ☁️ **Hospedaje**: [Rock Hosting Plus](https://rockhostingplus.com/)
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
+
+---
+
+<div align="center">
+  <sub>Desarrollado por <strong>DEVMARSAN</strong> | Stay Fresh. 👑</sub>
+</div>

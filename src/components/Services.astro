@@ -1,0 +1,59 @@
+---
+const services = [
+  {
+    title: "Corte de Autor",
+    description: "Geometría perfecta aplicada a tu cabello. Diseños atrevidos, desvanecidos limpios y texturas modernas.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243zm0 0l-2.879 2.879m4.828-4.828a3 3 0 104.243-4.243 3 3 0 00-4.243 4.243z"></path></svg>`,
+    color: "neon-cyan"
+  },
+  {
+    title: "Afeitado Fresh",
+    description: "Navaja libre, vapor focalizado y productos icy-mint para un acabado suave y revitalizante.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>`,
+    color: "neon-pink"
+  },
+  {
+    title: "Diseño de Barba",
+    description: "Line-ups láser y esculpido tridimensional. Redefinimos tu estructura facial al milímetro.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0zm6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>`,
+    color: "neon-blue"
+  },
+  {
+    title: "Color & Bleach",
+    description: "Decoloraciones platinadas, colores fantasía y matices profesionales para un look que rompe esquemas.",
+    icon: `<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>`,
+    color: "neon-cyan"
+  }
+];
+---
+<section id="servicios" class="py-32 relative z-10 bg-brand-light">
+  <div class="container mx-auto px-6 max-w-7xl">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 reveal">
+      <div class="max-w-xl">
+        <span class="text-neon-pink uppercase tracking-[0.2em] text-sm font-bold flex items-center gap-4 mb-4">
+          <span class="w-8 h-[2px] bg-neon-pink"></span> 
+          Innovación & Estilo
+        </span>
+        <h2 class="text-5xl md:text-6xl font-serif font-extrabold text-brand-dark mt-2 leading-tight">Servicios <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-neon-cyan to-neon-blue">Next-Gen</span></h2>
+      </div>
+      <p class="text-brand-dark/70 max-w-sm mt-8 md:mt-0 font-medium text-base leading-relaxed">
+        Olvídate de lo aburrido. Traemos la vanguardia en diseño capilar con un enfoque puramente contemporáneo.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {services.map((service, index) => (
+        <div class="reveal group relative bg-white rounded-xl p-8 transition-all duration-300 hover:-translate-y-2 z-10 gradient-border-hover shadow-lg shadow-brand-dark/5" style={`transition-delay: ${index * 100}ms`}>
+          <!-- Inner content background to cover gradient border center -->
+          <div class="absolute inset-[1px] bg-white rounded-xl z-[-1] transition-colors"></div>
+          
+          <div class={`w-14 h-14 rounded-lg bg-brand-light flex items-center justify-center text-${service.color} mb-8 transition-all duration-300 group-hover:scale-110 shadow-sm border border-brand-dark/5`} set:html={service.icon}>
+          </div>
+          
+          <h3 class="text-2xl font-sans font-bold text-brand-dark mb-4 tracking-wide">{service.title}</h3>
+          <p class="text-brand-dark/70 text-sm leading-relaxed font-medium">{service.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

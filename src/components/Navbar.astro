@@ -1,0 +1,44 @@
+---
+---
+<nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 bg-black/20 backdrop-blur-md text-white border-b border-transparent">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
+    <a href="#" class="flex flex-col items-start leading-none group">
+      <span class="font-serif text-xl font-bold tracking-[0.1em] text-white transition-all group-hover:neon-text-pink drop-shadow-md">TBC.</span>
+      <span class="text-[0.6rem] uppercase tracking-widest text-white/90 font-bold group-hover:text-neon-cyan/90 drop-shadow-md">The Barber Crown</span>
+    </a>
+    
+    <div class="hidden md:flex items-center space-x-10 text-xs uppercase tracking-[0.2em] font-bold">
+      <a href="#servicios" class="hover:text-neon-cyan transition-colors duration-300 relative group drop-shadow-sm">
+        Servicios
+        <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-neon-cyan group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="#galeria" class="hover:text-neon-pink transition-colors duration-300 relative group drop-shadow-sm">
+        Galería
+        <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-neon-pink group-hover:w-full transition-all duration-300"></span>
+      </a>
+      <a href="#precios" class="hover:text-neon-blue transition-colors duration-300 relative group drop-shadow-sm">
+        Precios
+        <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-neon-blue group-hover:w-full transition-all duration-300"></span>
+      </a>
+    </div>
+    
+    <a href="#contacto" class="hidden md:inline-flex items-center justify-center font-bold text-xs uppercase tracking-widest px-8 py-3 rounded-full btn-neon transition-all overflow-hidden drop-shadow-lg border border-white/20">
+      <span class="relative z-10 text-white">Reserva tu cita</span>
+    </a>
+  </div>
+</nav>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  if (navbar) {
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('bg-black/40', 'py-4', 'border-white/10', 'shadow-[0_10px_40px_rgba(0,0,0,0.3)]');
+        navbar.classList.remove('bg-black/20', 'py-6', 'border-transparent');
+      } else {
+        navbar.classList.remove('bg-black/40', 'py-4', 'border-white/10', 'shadow-[0_10px_40px_rgba(0,0,0,0.3)]');
+        navbar.classList.add('bg-black/20', 'py-6', 'border-transparent');
+      }
+    });
+  }
+</script>

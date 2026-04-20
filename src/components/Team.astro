@@ -1,0 +1,113 @@
+---
+import { Image } from 'astro:assets';
+
+import imgBarber1 from '../assets/images/barber1.png';
+import imgBarber2 from '../assets/images/barber2.png';
+import imgBarber3 from '../assets/images/barber3.png';
+import imgBarber4 from '../assets/images/barber4.png';
+
+const team = [
+  {
+    name: "ALTEZA JULIAN",
+    role: "Especialista en Fades",
+    days: "Lun a Sáb",
+    hours: "10:00 - 20:00",
+    image: imgBarber1,
+    accentHover: "hover:shadow-[0_0_30px_rgba(220,38,38,0.4)] hover:border-[#dc2626]/50",
+    textGradient: "from-[#dc2626] to-red-400"
+  },
+  {
+    name: "LADY VALENTINA",
+    role: "Color & Estructura",
+    days: "Mar a Dom",
+    hours: "09:00 - 19:00",
+    image: imgBarber2,
+    accentHover: "hover:shadow-[0_0_30px_rgba(37,99,235,0.4)] hover:border-[#2563eb]/50",
+    textGradient: "from-[#2563eb] to-blue-400"
+  },
+  {
+    name: "LORD MARCUS",
+    role: "Corte Clásico & Barba",
+    days: "Lun a Vie",
+    hours: "11:00 - 21:00",
+    image: imgBarber3,
+    accentHover: "hover:shadow-[0_0_30px_rgba(220,38,38,0.4)] hover:border-[#dc2626]/50",
+    textGradient: "from-[#dc2626] to-red-400"
+  },
+  {
+    name: "MISS ISABELLA",
+    role: "Estilismo y Texturas",
+    days: "Mié a Dom",
+    hours: "12:00 - 21:00",
+    image: imgBarber4,
+    accentHover: "hover:shadow-[0_0_30px_rgba(37,99,235,0.4)] hover:border-[#2563eb]/50",
+    textGradient: "from-[#2563eb] to-blue-400"
+  }
+];
+---
+
+<section id="equipo" class="py-24 bg-[#0a0a0a] relative overflow-hidden">
+  <!-- Glowing subtle backgrounds -->
+  <div class="absolute top-1/2 left-0 w-96 h-96 bg-[#dc2626] rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none transform -translate-y-1/2"></div>
+  <div class="absolute top-1/2 right-0 w-96 h-96 bg-[#2563eb] rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none transform -translate-y-1/2"></div>
+
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="text-center mb-16 animate-fade-in-up">
+      <h2 class="text-sm font-bold tracking-[0.3em] uppercase text-[#f4f1ea]/60 mb-4">Los Creadores del Estilo</h2>
+      <h3 class="text-4xl md:text-5xl font-serif font-extrabold text-[#f4f1ea] drop-shadow-[2px_2px_4px_rgba(0,0,0,0.9)]">
+        Conoce a tu <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-[#dc2626] to-[#2563eb]">Barbero</span>
+      </h3>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+      {team.map((member, index) => (
+        <div 
+          class={`group relative overflow-hidden rounded-2xl border border-white/10 bg-black transition-all duration-500 ease-out flex flex-col ${member.accentHover}`}
+          style={`animation-delay: ${index * 150}ms;`}
+        >
+          <!-- Contenedor de la Imagen con zoom -->
+          <div class="relative w-full aspect-[2/3] overflow-hidden">
+            <div class="absolute inset-0 bg-black/20 z-10 group-hover:bg-transparent transition-colors duration-500"></div>
+            <Image 
+              src={member.image} 
+              alt={member.name} 
+              width={600} 
+              format="webp"
+              quality={80}
+              class="w-full h-full object-cover object-center transform group-hover:scale-110 transition-transform duration-700 ease-[cubic-bezier(0.25,0.46,0.45,0.94)] grayscale-[30%] group-hover:grayscale-0"
+            />
+            
+            <!-- Gradiente para que el texto sea siempre legible -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent z-20"></div>
+            
+            <!-- Contenido que sube levemente con el hover -->
+            <div class="absolute bottom-0 left-0 w-full p-8 z-30 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              <h4 class="text-2xl font-sans font-extrabold text-[#f4f1ea] uppercase tracking-wider mb-1 drop-shadow-md">
+                {member.name}
+              </h4>
+              <p class={`text-sm font-bold uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r ${member.textGradient} mb-4`}>
+                {member.role}
+              </p>
+              
+              <!-- Info de Horarios -->
+              <div class="flex flex-col gap-2 border-t border-white/10 pt-4 opacity-80 group-hover:opacity-100 transition-opacity duration-300">
+                <div class="flex items-center gap-3 text-[#f4f1ea]">
+                  <svg class="w-5 h-5 text-[#f4f1ea]/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                  <span class="text-sm font-medium tracking-wide">{member.days}</span>
+                </div>
+                <div class="flex items-center gap-3 text-[#f4f1ea]">
+                  <svg class="w-5 h-5 text-[#f4f1ea]/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span class="text-sm font-medium tracking-wide">{member.hours}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
